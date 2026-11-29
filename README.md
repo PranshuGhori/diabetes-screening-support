@@ -92,7 +92,7 @@ read those files, so all three deliverables report the same numbers.
 ## Live application
 
 - Public Streamlit URL: _not deployed yet_ (add the URL here once the deployment has been verified)
-- GitHub repository: _to be added_
+- GitHub repository: https://github.com/PranshuGhori/diabetes-screening-support
 
 ## Documentation
 
