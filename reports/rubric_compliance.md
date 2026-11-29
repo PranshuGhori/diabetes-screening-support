@@ -18,7 +18,7 @@ Where each grading requirement is addressed. "NB" = `notebooks/diabetes_analysis
 | Source selection and binary target rationale | NB 2.1; `reports/dataset_audit.md`; slide 3 |
 | Dimensions, types, missing, invalid, unique values, descriptive statistics | NB 2.2 |
 | Data dictionary with feature types | NB 2.2; `src/preprocessing.py` (`DATA_DICTIONARY`) |
-| Sample vs full dataset comparison | NB 2.3; `reports/tables/sample_vs_full_comparison.csv` |
+| Sample vs full dataset comparison | NB 2.3; `reports/tables/sample_vs_full_comparison.csv`; backup slide 13 |
 | Phase 1 findings verified (full file vs sample, labelled) | NB 2.3; `reports/tables/phase1_verification.csv`; slide 4 |
 | Target distribution and class imbalance explanation | NB 2.4 (Fig. 1) |
 | EDA on training data only: BMI, age, BMI category, BP and other indicators, general health, income, education, heatmap, multivariate | NB 2.5 (Figs. 2-9) |
@@ -76,11 +76,31 @@ Where each grading requirement is addressed. "NB" = `notebooks/diabetes_analysis
 
 ## Presentation Slide Formatting (10)
 
+The deck was revised for a business-school audience: one message per slide, plain language, and a CRISP-DM stage strip
+on every slide. Technical detail moved to backup slides and remains in the notebook. The first, more technical version
+is kept in `reports/archive/`.
+
+| Slide | Rubric item | What the instructor can assess |
+|---|---|---|
+| 1 | Title | Project, course, Team Dhurandhars, five members |
+| 2 | Business Understanding (20) | Problem, limited resources, why ML, benefits, stakeholders, central business question |
+| 3 | Data Understanding (20) | BRFSS 2015, 253,680 to 20,000 stratified sample, 21 predictors in four groups, binary target, 14% / 86%, data quality |
+| 4 | Data Understanding | Prevalence by general health, BMI, age, blood pressure; takeaway |
+| 5 | Data Preparation (30) | Six-step workflow; missing values and duplicates; feature engineering; scaling; 16,000 / 4,000 split; imbalance treatments tested |
+| 6 | Modeling (30) | Baseline + four models and why; 5-fold CV; tuning; training vs validation performance and overfitting; selection |
+| 7 | Evaluation (30) | Test accuracy, precision, recall, F1, ROC-AUC, average precision for all models; why accuracy misleads |
+| 8 | Evaluation | Threshold 0.50 vs 0.144; recall 14.2% to 80.3%; cases found 79 to 447; precision trade-off; top five indicators |
+| 9 | Evaluation / business value | 20% capacity: model 55.5%, BMI 39.3%, age 31.7%, random 20%; 2.77x random; retrospective caveat |
+| 10 | Deployment (20) | Streamlit app, four pages, screenshots, repository link |
+| 11 | Ethics and conclusion | Limitations, fairness finding by age, recommendations, answer to the business question |
+| 12-23 | Backup (Q&A only) | Sampling validation, duplicates, imbalance, tuning, feature engineering, calibration, confidence intervals, ROC/PR, SHAP, fairness, all capacities |
+
 | Requirement | Where |
 |---|---|
-| 11 slides in the required order, consistent design, speaker notes | `submission/diabetes_presentation.pptx` (built by `src/make_presentation.py` from the saved tables) |
-| Timing plan and Q&A preparation | `reports/presentation_qa.md` |
-| **To complete by the team:** team name and member names on slide 1 | `reports/presentation_details.json`, then re-run `python src/make_presentation.py` |
+| Consistent fonts, colors, layouts; speaker notes for five presenters | `submission/diabetes_presentation.pptx`, built by `src/make_presentation.py` from the saved result tables |
+| Timing plan (9:45), speaker split, Q&A answers | `reports/presentation_qa.md` |
+| Model improvement methods explained | Slides 5, 6 and 8 (feature engineering, cross-validation, tuning, threshold) |
+| **To complete by the team:** four remaining member names on slide 1; public app URL on slide 10 | `reports/presentation_details.json`, then `python src/make_presentation.py` |
 
 ## Python Code Execution and Results Validation (20)
 

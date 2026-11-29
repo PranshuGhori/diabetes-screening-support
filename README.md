@@ -37,7 +37,7 @@ src/evaluation.py              metrics, thresholds, bootstrap intervals, subgrou
 src/screening.py               screening-capacity simulation
 models/                        best_model.joblib, all_models.joblib, model_metadata.json
 reports/                       figures/, tables/, model_metrics.csv, dataset_audit.md, model_card.md,
-                               rubric_compliance.md
+                               rubric_compliance.md, presentation_qa.md, archive/ (first deck version)
 tests/                         pytest suite (data, leakage, model, screening arithmetic, app)
 app.py                         Streamlit application (4 pages)
 submission/                    self-contained package for the instructor
