@@ -72,7 +72,7 @@ Where each grading requirement is addressed. "NB" = `notebooks/diabetes_analysis
 | Page 3 model performance (table, metrics, confusion matrix, ROC, PR, importance) | `app.py` `page_performance` |
 | Page 4 about and limitations | `app.py` `page_about` |
 | Deployment preparation | `requirements.txt`, `.streamlit/config.toml`, README "Deploying" |
-| Public URL (extra credit) | See README "Live application". Counts only once a public URL has been verified. |
+| Public URL (extra credit) | https://diabetes-screening-prioritization.streamlit.app (verified from a signed-out browser; all four pages load and report the notebook's numbers) |
 
 ## Presentation Slide Formatting (10)
 
@@ -100,7 +100,7 @@ is kept in `reports/archive/`.
 | Consistent fonts, colors, layouts; speaker notes for five presenters | `submission/diabetes_presentation.pptx`, built by `src/make_presentation.py` from the saved result tables |
 | Timing plan (9:45), speaker split, Q&A answers | `reports/presentation_qa.md` |
 | Model improvement methods explained | Slides 5, 6 and 8 (feature engineering, cross-validation, tuning, threshold) |
-| **To complete by the team:** four remaining member names on slide 1; public app URL on slide 10 | `reports/presentation_details.json`, then `python src/make_presentation.py` |
+| **To complete by the team:** four remaining member names on slide 1 | `reports/presentation_details.json`, then `python src/make_presentation.py` |
 
 ## Python Code Execution and Results Validation (20)
 

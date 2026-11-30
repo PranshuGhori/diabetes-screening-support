@@ -91,7 +91,7 @@ read those files, so all three deliverables report the same numbers.
 
 ## Live application
 
-- Public Streamlit URL: _not deployed yet_ (add the URL here once the deployment has been verified)
+- Public Streamlit URL: https://diabetes-screening-prioritization.streamlit.app (deployed from `main`, Python 3.12; verified from a signed-out browser)
 - GitHub repository: https://github.com/PranshuGhori/diabetes-screening-support
 
 ## Documentation
