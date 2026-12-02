@@ -1,20 +1,14 @@
 {
   "selected_model": "XGBoost",
-  "calibration": "Uncalibrated",
-  "threshold": 0.143645,
-  "target_recall_for_threshold": 0.8,
-  "feature_set": "+ 4 engineered",
-  "imbalance_treatment": "none",
-  "hyperparameters": {
-    "colsample_bytree": 0.93155,
-    "learning_rate": 0.0647,
-    "max_depth": 3,
-    "min_child_weight": 1,
-    "n_estimators": 147,
-    "reg_lambda": 0.71329,
-    "subsample": 0.86754
+  "settings": {
+    "colsample_bytree": 0.507,
+    "learning_rate": 0.0181,
+    "max_depth": 4,
+    "n_estimators": 518,
+    "subsample": 0.9085
   },
-  "predictors": [
+  "threshold": 0.13795171678066254,
+  "features": [
     "HighBP",
     "HighChol",
     "CholCheck",
@@ -39,37 +33,47 @@
   ],
   "training_rows": 16000,
   "test_rows": 4000,
-  "training_prevalence": 0.139375,
-  "test_prevalence": 0.13925,
-  "dataset_sha256": "6428419d8985c004b570d2e521d7a011eaf0c795c74f1cd4663fcfbda0424921",
-  "random_state": 42,
-  "test_metrics_at_threshold": {
-    "accuracy": 0.71825,
-    "balanced_accuracy": 0.7535657653157266,
-    "precision": 0.305327868852459,
-    "recall": 0.8025134649910234,
-    "specificity": 0.7046180656404298,
-    "f1": 0.44235526966848093,
-    "roc_auc": 0.830142703614807,
-    "average_precision": 0.4175924535962401,
-    "brier": 0.09713947772979736
+  "test_metrics_default_threshold": {
+    "accuracy": 0.86425,
+    "precision": 0.5492957746478874,
+    "recall": 0.1400359066427289,
+    "f1": 0.22317596566523606,
+    "roc_auc": 0.8302887079709514
   },
-  "confusion_matrix_at_threshold": {
+  "test_metrics_selected_threshold": {
+    "accuracy": 0.7195,
+    "precision": 0.3076923076923077,
+    "recall": 0.8114901256732495,
+    "f1": 0.4461994076999013,
+    "roc_auc": 0.8302887079709514
+  },
+  "confusion_matrix_selected_threshold": {
     "tn": 2426,
     "fp": 1017,
-    "fn": 110,
-    "tp": 447
+    "fn": 105,
+    "tp": 452
   },
-  "score_quantiles_training_oof": {
-    "0.5": 0.07709341496229172,
-    "0.7": 0.1805870682001114,
-    "0.8": 0.2614380717277527,
-    "0.9": 0.36769571900367737
-  },
-  "versions": {
-    "scikit-learn": "1.9.1",
-    "xgboost": "3.4.1",
-    "pandas": "3.1.1",
-    "numpy": "2.5.5"
+  "feature_importance": {
+    "HighBP": 0.3587999939918518,
+    "GenHlth": 0.1543000042438507,
+    "HighChol": 0.07779999822378159,
+    "DiffWalk": 0.05620000138878822,
+    "HeartDiseaseorAttack": 0.052000001072883606,
+    "Age": 0.04639999940991402,
+    "BMI": 0.042100001126527786,
+    "HvyAlcoholConsump": 0.02290000021457672,
+    "Stroke": 0.020500000566244125,
+    "Income": 0.019099999219179153,
+    "Sex": 0.01889999955892563,
+    "CholCheck": 0.01860000006854534,
+    "PhysHlth": 0.017500000074505806,
+    "PhysActivity": 0.014100000262260437,
+    "Education": 0.013399999588727951,
+    "MentHlth": 0.012799999676644802,
+    "Fruits": 0.011800000444054604,
+    "Veggies": 0.011800000444054604,
+    "AnyHealthcare": 0.01140000019222498,
+    "Smoker": 0.010499999858438969,
+    "NoDocbcCost": 0.009100000374019146
   }
 }

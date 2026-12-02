@@ -1,9 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-.pytest_cache/
 .ipynb_checkpoints/
 .DS_Store
-# The 22 MB source file is downloaded from Kaggle (see README); the 20,000-row sample is tracked.
-data/raw/*.csv
-submission/outputs/
+data/
